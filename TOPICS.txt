@@ -1,0 +1,15 @@
+tarkov-spt
+tarkov-spt-windows
+tarkov-spt-offline
+tarkov-spt-tool
+spt
+spt-mods
+mod-manager
+tarkov
+tarkov-spt-save-editor
+tarkov-spt-config-editor
+tarkov-spt-profile-manager
+tarkov-spt-manager
+tarkov-spt-manager-windows
+spt-mod-manager
+tarkov-spt-load-order
